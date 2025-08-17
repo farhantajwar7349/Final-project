@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 100 100" fill="none">
+  <rect x="5" y="5" width="90" height="90" rx="18" fill="#0d6efd" opacity="0.1"/>
+  <path d="M20 60 C35 35, 65 35, 80 60" stroke="#0d6efd" stroke-width="6" fill="none"/>
+  <circle cx="35" cy="45" r="6" fill="#0d6efd"/>
+  <circle cx="65" cy="45" r="6" fill="#0d6efd"/>
+  <text x="50" y="85" text-anchor="middle" font-size="12" fill="#0d6efd" font-family="Arial">HB</text>
+</svg>
